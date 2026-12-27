@@ -1,0 +1,18 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="qgis-style-palette-generator"
+version="1.0.0"
+description="Generate an original categorized point-layer QML style from field values and a two-color palette."
+readme="README.md"
+requires-python=">=3.11"
+license="MIT"
+dependencies=[]
+
+[project.scripts]
+"qgis-style-palette-generator"="qgis_style_palette_generator.cli:main"
+
+[tool.setuptools.packages.find]
+include=["qgis_style_palette_generator*"]
